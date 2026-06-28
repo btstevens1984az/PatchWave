@@ -6,10 +6,6 @@ Built for the monthly patch Tuesday workflow: know what's patched, what's waitin
 
 ## Screenshots
 
-| View | Preview |
-|------|---------|
-| Overview | ![Patch ring dashboard with campaign stats](media/overview.png) |
-
 ![PatchWave overview](media/overview.png)
 
 ## What it does
